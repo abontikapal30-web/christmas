@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #09251c;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #ffdf70;
+            margin-top: 70px;
+            font-size: 42px;
+            animation: glow 2s infinite alternate;
+        }
+
+        .tree {
+            font-size: 130px;
+            margin-top: 35px;
+            animation: move 2s infinite alternate ease-in-out;
+        }
+
+        h2 {
+            margin-top: 25px;
+            color: #fff;
+        }
+
+        .snow {
+            position: absolute;
+            top: -30px;
+            color: white;
+            font-size: 24px;
+            animation: fall 5s linear infinite;
+        }
+
+        @keyframes move {
+            from { transform: rotate(-5deg); }
+            to { transform: rotate(5deg); }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px gold; }
+            to { text-shadow: 0 0 25px gold; }
+        }
+
+        @keyframes fall {
+            to { transform: translateY(110vh); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎄 Merry Christmas 🎄</h1>
+
+    <div class="tree">🎄</div>
+
+    <h2>✨ Spread Love & Happiness ✨</h2>
+
+    <div class="snow" style="left:10%">❄</div>
+    <div class="snow" style="left:30%; animation-delay:1s">❄</div>
+    <div class="snow" style="left:50%; animation-delay:2s">❄</div>
+    <div class="snow" style="left:70%; animation-delay:0.5s">❄</div>
+    <div class="snow" style="left:90%; animation-delay:1.5s">❄</div>
+
+</body>
+</html>
